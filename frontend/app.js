@@ -12,6 +12,6 @@ document.getElementById("submitBtn").addEventListener("click", async () => {
       resultDiv.textContent = `Field 1: ${field1} | Field 2: ${field2}`;
     }
   } catch (err) {
-    resultDiv.textContent = "ОШИБКА: " + err;
+    resultDiv.textContent = "ERROR: " + err;
   }
 });

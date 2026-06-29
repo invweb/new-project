@@ -13,8 +13,8 @@
     "windows": [
       {
         "title": "Tauri + Rust",
-        "width": 520,
-        "height": 420,
+        "width": 560,
+        "height": 440,
         "resizable": false
       }
     ],
