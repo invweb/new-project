@@ -1,6 +1,6 @@
 #[tauri::command]
 fn process_data(field1: String, field2: String) -> String {
-    format!("Поле 1: {} | Поле 2: {}", field1, field2)
+    format!("Field 1: {} | Field 2: {}", field1, field2)
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]

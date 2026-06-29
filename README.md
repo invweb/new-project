@@ -1,47 +1,47 @@
 # Tauri + Rust Input App
 
-Простое десктопное приложение на **Tauri 2** с двумя полями ввода, кнопкой и отображением результата.
+A simple desktop application built with **Tauri 2** featuring two input fields, a button, and a result display area.
 
-## Технологии
+## Technologies
 
-| Технология | Описание |
+| Technology | Description |
 |---|---|
-| **Tauri 2** | Фреймворк для создания десктопных приложений с веб-интерфейсом |
-| **Rust** | Backend — обработка данных и Tauri commands |
-| **HTML** | Структура фронтенда |
-| **CSS** | Стилизация интерфейса (тёмная тема) |
-| **JavaScript** | Логика взаимодействия с Tauri API |
+| **Tauri 2** | Desktop application framework with a web-based UI |
+| **Rust** | Backend — data processing and Tauri commands |
+| **HTML** | Frontend markup |
+| **CSS** | UI styling (dark theme) |
+| **JavaScript** | Frontend logic and Tauri API interaction |
 
-## Скриншоты
+## Screenshots
 
-### Начальное состояние
-![Пустые поля](screenshots/app-empty.png)
+### Empty State
+![Empty fields](screenshots/app-empty.png)
 
-### С заполненными данными
-![С результатом](screenshots/app-filled.png)
+### With Data
+![With result](screenshots/app-filled.png)
 
-## Запуск
+## Getting Started
 
 ```bash
-# Установка зависимостей
+# Install dependencies
 npm install
 
-# Запуск в режиме разработки
+# Run in development mode
 cargo tauri dev
 ```
 
-## Структура проекта
+## Project Structure
 
 ```
 .
 ├── frontend/
-│   ├── index.html        # HTML-разметка приложения
-│   └── app.js            # JavaScript-логика
+│   ├── index.html        # Application HTML layout
+│   └── app.js            # JavaScript logic
 └── src-tauri/
     ├── src/
     │   ├── lib.rs        # Tauri command (process_data)
-    │   └── main.rs       # Точка входа
-    ├── tauri.conf.json   # Конфигурация Tauri
-    ├── Cargo.toml        # Rust зависимости
-    └── icons/            # Иконки приложения
+    │   └── main.rs       # Entry point
+    ├── tauri.conf.json   # Tauri configuration
+    ├── Cargo.toml        # Rust dependencies
+    └── icons/            # Application icons
 ```

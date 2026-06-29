@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "Python + Tauri",
+        "title": "Tauri + Rust",
         "width": 520,
         "height": 420,
         "resizable": false

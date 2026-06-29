@@ -9,7 +9,7 @@ document.getElementById("submitBtn").addEventListener("click", async () => {
       const result = await invoke("process_data", { field1, field2 });
       resultDiv.textContent = result;
     } else {
-      resultDiv.textContent = `Поле 1: ${field1} | Поле 2: ${field2}`;
+      resultDiv.textContent = `Field 1: ${field1} | Field 2: ${field2}`;
     }
   } catch (err) {
     resultDiv.textContent = "ОШИБКА: " + err;
