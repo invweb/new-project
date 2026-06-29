@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python + Tauri App</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      background: #16213e;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      width: 400px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+      font-size: 1.4rem;
+      color: #e94560;
+    }
+    .field {
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #0f3460;
+      border-radius: 8px;
+      background: #1a1a2e;
+      color: #eee;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    input:focus { border-color: #e94560; }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border: none;
+      border-radius: 8px;
+      background: #e94560;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover { background: #c73550; }
+    .result {
+      margin-top: 20px;
+      padding: 14px;
+      border-radius: 8px;
+      background: #1a1a2e;
+      border: 1px solid #0f3460;
+      min-height: 48px;
+      word-break: break-word;
+      color: #53d8fb;
+      font-size: 0.95rem;
+    }
+    .result .placeholder { color: #555; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Python + Tauri</h1>
+    <div class="field">
+      <label for="field1">Поле 1</label>
+      <input type="text" id="field1" placeholder="Введите текст..." />
+    </div>
+    <div class="field">
+      <label for="field2">Поле 2</label>
+      <input type="text" id="field2" placeholder="Введите текст..." />
+    </div>
+    <button id="submitBtn">Показать</button>
+    <div class="result" id="result">
+      <span class="placeholder">Результат появится здесь...</span>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
